@@ -1,6 +1,6 @@
 # tts_app
 
-A new Flutter project.
+It is a talk-to-speech implementation.
 
 ## Getting Started
 
